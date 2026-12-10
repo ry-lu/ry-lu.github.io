@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ry-lu.github.io/sitemap.xml
